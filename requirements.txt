@@ -1,0 +1,12 @@
+langchain
+langchain-core
+langchain-openai
+langchain-text-splitters
+langchain-chroma
+chromadb
+python-dotenv
+openai
+requests
+unstructured
+markdown
+sentence-transformers

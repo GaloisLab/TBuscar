@@ -1,0 +1,8 @@
+__pycache__/
+.venv
+.venv-1
+venv
+.DS_Store
+vector_db/11aab4e4-05bb-4542-b585-694259864899/
+vector_db/chroma.sqlite3
+.agents/
